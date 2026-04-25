@@ -1,0 +1,7 @@
+# Python önbellek dosyaları
+__pycache__/
+*.pyc
+
+# Kişisel veri dosyaları
+notlar.json
+rutinler.json
